@@ -48,11 +48,9 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Link href="/contact">
-            <Button className="bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-nav-cta">
-              Book Consultation
-            </Button>
-          </Link>
+          <Button asChild className="bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-nav-cta">
+            <Link href="/contact">Book Consultation</Link>
+          </Button>
         </nav>
 
         {/* Mobile Toggle */}
@@ -82,11 +80,9 @@ export function Navbar() {
                 {link.name}
               </Link>
             ))}
-            <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)}>
-              <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90 mt-2" data-testid="button-mobile-nav-cta">
-                Book Consultation
-              </Button>
-            </Link>
+            <Button asChild className="w-full bg-primary text-primary-foreground hover:bg-primary/90 mt-2" data-testid="button-mobile-nav-cta">
+              <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)}>Book Consultation</Link>
+            </Button>
           </nav>
         </div>
       )}

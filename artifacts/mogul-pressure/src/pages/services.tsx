@@ -143,11 +143,11 @@ export default function Services() {
                       </div>
                     </div>
 
-                    <Link href={`/contact?service=${service.id}`}>
-                      <Button className="bg-primary text-primary-foreground hover:bg-primary/90 group" data-testid={`service-cta-${service.id}`}>
+                    <Button asChild className="bg-primary text-primary-foreground hover:bg-primary/90 group" data-testid={`service-cta-${service.id}`}>
+                      <Link href={`/contact?service=${service.id}`}>
                         Request Consultation <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-                      </Button>
-                    </Link>
+                      </Link>
+                    </Button>
                   </div>
                 </div>
               </motion.div>
@@ -163,11 +163,9 @@ export default function Services() {
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
             Book a general discovery session and let our experts help identify the most critical areas for your growth.
           </p>
-          <Link href="/contact">
-            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8" data-testid="services-general-cta">
-              Schedule Discovery Call
-            </Button>
-          </Link>
+          <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8" data-testid="services-general-cta">
+            <Link href="/contact">Schedule Discovery Call</Link>
+          </Button>
         </div>
       </section>
     </>

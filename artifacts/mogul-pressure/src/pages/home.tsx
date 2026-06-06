@@ -107,16 +107,12 @@ export default function Home() {
               MOGUL PRESSURE LLC helps investors, entrepreneurs, and businesses navigate opportunities through expert consulting, strategic planning, and market insights.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/contact">
-                <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg w-full sm:w-auto" data-testid="hero-btn-primary">
-                  Book Consultation
-                </Button>
-              </Link>
-              <Link href="/services">
-                <Button size="lg" variant="outline" className="border-white/20 text-foreground bg-white hover:bg-white/90 text-lg w-full sm:w-auto" data-testid="hero-btn-secondary">
-                  Explore Services
-                </Button>
-              </Link>
+              <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg w-full sm:w-auto" data-testid="hero-btn-primary">
+                <Link href="/contact">Book Consultation</Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="border-white/20 text-foreground bg-white hover:bg-white/90 text-lg w-full sm:w-auto" data-testid="hero-btn-secondary">
+                <Link href="/services">Explore Services</Link>
+              </Button>
             </div>
           </motion.div>
         </div>
@@ -199,11 +195,9 @@ export default function Home() {
             >
               <Card className="h-full bg-foreground text-white border-none flex flex-col justify-center items-center text-center p-8">
                 <h3 className="font-serif text-2xl font-bold mb-4">Ready to elevate your strategy?</h3>
-                <Link href="/services">
-                  <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground" data-testid="all-services-btn">
-                    View All Services
-                  </Button>
-                </Link>
+                <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground" data-testid="all-services-btn">
+                  <Link href="/services">View All Services</Link>
+                </Button>
               </Card>
             </motion.div>
           </div>
@@ -317,11 +311,9 @@ export default function Home() {
           <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
             Schedule a consultation today to discuss how MOGUL PRESSURE LLC can drive your success.
           </p>
-          <Link href="/contact">
-            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8 py-6" data-testid="bottom-cta-btn">
-              Book Consultation Now
-            </Button>
-          </Link>
+          <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8 py-6" data-testid="bottom-cta-btn">
+            <Link href="/contact">Book Consultation Now</Link>
+          </Button>
         </div>
       </section>
     </>
