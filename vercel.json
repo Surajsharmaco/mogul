@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm --filter @workspace/mogul-pressure run build",
+  "outputDirectory": "artifacts/mogul-pressure/dist/public",
+  "installCommand": "pnpm install",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
