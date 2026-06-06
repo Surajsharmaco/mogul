@@ -1,0 +1,237 @@
+Build a professional, modern, trustworthy, US-based consulting company website for:
+
+Company Name: MOGUL PRESSURE LLC
+
+Business Type:
+Business Consulting & Real Estate Consulting Services
+
+Business Address:
+1124 S MacArthur Blvd #1
+Springfield, IL 62704
+United States
+
+Phone:
++1 737-292-2260
+
+Target Market:
+United States
+
+Primary Goal:
+Create a professional business website that meets common merchant account and payment gateway review requirements. The website must look like a legitimate, established consulting company and contain all required legal, compliance, and customer-support pages.
+
+Design Requirements:
+
+* Premium corporate design
+* White, navy blue, and gold color palette
+* Mobile responsive
+* Fast loading
+* SEO optimized
+* Professional typography
+* Trust-building layout
+* SSL-ready structure
+* Sticky navigation
+* Footer with all legal links
+
+Website Structure:
+
+1. Home Page
+   Hero Section:
+   Headline:
+   "Strategic Consulting Solutions for Real Estate Growth & Business Success"
+
+Subheadline:
+"MOGUL PRESSURE LLC helps investors, entrepreneurs, and businesses navigate opportunities through expert consulting, strategic planning, and market insights."
+
+Buttons:
+
+* Book Consultation
+* Contact Us
+
+Include:
+
+* About Company section
+* Services overview
+* Why Choose Us
+* Client-focused process
+* FAQ section
+* Testimonials section
+* Contact CTA
+
+2. About Us
+   Include:
+
+* Company mission
+* Company vision
+* Professional approach
+* Commitment to compliance and transparency
+* US-based consulting company description
+
+3. Services Page
+
+Service 1:
+Real Estate Consulting
+
+Service 2:
+Investment Strategy Consulting
+
+Service 3:
+Business Growth Consulting
+
+Service 4:
+Market Research & Analysis
+
+Service 5:
+Project Evaluation Services
+
+For each service include:
+
+* Overview
+* Benefits
+* Process
+* Consultation CTA
+
+4. Contact Page
+
+Display:
+
+Company Name:
+MOGUL PRESSURE LLC
+
+Address:
+1124 S MacArthur Blvd #1
+Springfield, IL 62704
+USA
+
+Phone:
+737-292-2260
+
+Contact Form Fields:
+
+* Name
+* Email
+* Phone
+* Service Needed
+* Message
+
+Include Google Maps embed placeholder.
+
+5. Privacy Policy Page
+
+Generate a complete professional US-compliant Privacy Policy.
+
+Include:
+
+* Information collected
+* Contact details
+* Cookies
+* Analytics
+* Payment information handling
+* Third-party services
+* Data protection measures
+* User rights
+* Children's privacy
+* California privacy disclosures
+* Policy updates
+
+6. Terms & Conditions Page
+
+Include:
+
+* Website use
+* Service disclaimer
+* Limitation of liability
+* Intellectual property
+* Payment terms
+* Cancellation terms
+* Governing law
+* User responsibilities
+* Dispute resolution
+* Account termination rights
+* Contact information
+
+7. Refund & Cancellation Policy Page
+
+Create a customer-friendly policy.
+
+Important:
+
+* Consultation services may be eligible for review.
+* Refund requests must be submitted within 30 days of purchase.
+* Every refund request will undergo verification and internal review.
+* Verification process may take up to 30 business days.
+* Approved refunds will be processed to the original payment method.
+* Fraudulent or abusive refund requests may be rejected.
+* Customers must provide proof of purchase.
+* Cancellation requests should be submitted in writing.
+* Partial refunds may be issued where applicable.
+* Company reserves the right to request supporting documents.
+
+Make this policy appear fair, transparent, and customer-focused.
+
+8. Disclaimer Page
+
+Include:
+
+* No guarantee of investment returns
+* No guarantee of business outcomes
+* Informational purposes only
+* User responsibility notice
+
+9. Cookie Policy Page
+
+Include:
+
+* Cookie types
+* Usage purpose
+* Analytics cookies
+* Marketing cookies
+* Cookie preferences
+
+10. Accessibility Statement
+
+Include:
+
+* ADA-friendly commitment
+* Contact information for accessibility requests
+
+Footer Requirements:
+
+Show:
+
+* Company Name
+* Address
+* Phone Number
+* Copyright
+* Privacy Policy
+* Terms & Conditions
+* Refund Policy
+* Disclaimer
+* Cookie Policy
+* Accessibility Statement
+* Contact
+
+Technical Requirements:
+
+* React + Next.js
+* SEO metadata
+* Open Graph tags
+* Structured data schema
+* Sitemap.xml
+* Robots.txt
+* SSL-ready
+* Responsive navigation
+* Form validation
+* Professional animations
+* Fast performance
+
+Trust Signals:
+
+* Secure Website Badge
+* SSL Protected Badge
+* Business Consulting Experts
+* Transparent Refund Policy
+* Professional Support
+
+Create all pages with realistic professional content, not placeholders.
+
+Generate complete production-ready website code.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mogulpressure.com/sitemap.xml
